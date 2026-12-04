@@ -1,3 +1,6 @@
+> [!NOTE]
+> A spiritual successor to this project is deployed at [https://part-out.onrender.com/](https://part-out.onrender.com/).
+
 > [!WARNING]
 > Due to a security flaw which exposes the project's API keys, this project's Rebrickable API key has been inactivated. The project will no longer function as intended and will not be maintained.
 
